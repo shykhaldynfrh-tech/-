@@ -1,0 +1,220 @@
+<HTML>
+<head>
+
+<title> web site  <title>
+
+
+
+
+
+</head>
+
+<title>Creating Tables in HTML</title>
+</head>
+<body bgcolor =" red"  >
+
+
+
+<img src="https://www.w3schools.com/html/img_chania.jpg" alt="Flowers in Chania" width="460" height="345">
+
+<p>Get suggestions <B>from Grammarly </B>while you<I> write in </I>desktop applications and <U>sites</U> across the web—as you <sup>move between</sup> apps, social media, <Big>documents</big>, messages, and <s>emails</s>.
+</p>
+
+
+
+<FONT COLOR="red" SIZE="5" FACE="Times New Roman"WIDTH="80%" ALIGN="Center">
+<marquee behavior ="scroll" direction ="left" loop="3" bgcolor="blue">
+<B><U> <FONT SIZE="7" COLOR="black">I</font>,m writing my first web page</B> </u>
+</marquee>
+</font>
+<A href="https://www.youtube.com/"><img src="https://syria.news/images/2019_04/2019_04_07/09a47bbb-07041912_m2.jpg" height="50" width="100"ALIGN="left" BORDER="5"><br>
+</A><br>
+
+
+
+
+
+
+
+
+
+ 
+   
+   
+   
+   
+ <a href="../classes/TilingSprite.html">  <br>TilingSprite</a>
+ 
+ 
+ 
+
+ 
+
+ https://youtu.be/4qfu2QmGds0
+ 
+ 
+ 
+ 
+ 
+ 
+    
+   <h2>HTML Table (Default Style)</h2>
+    <table border ="2">
+        <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Murad</td>
+            <td rowspan="2">35</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Noor</td>
+            
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Kamal</td>
+            <td>33</td>
+			
+			<tr>
+            <td>4</td>
+            <td>Maryam</td>
+            <td>3</td>
+        </tr>
+    </table>
+			
+        </tr>
+		<h2>بعض مناطق المملكة   </h2>
+		
+		<ul type="circle" >
+		<li> جدة </li>
+		<LI> الرياض  </LI>
+		<LI> الدمام </LI>
+		<LI> ابها </LI>
+		</ul>
+		
+		
+		<dl> 
+		<dt><h4>HTML</h4><dd>Hyper text markup languages</dd></dt>
+		<dt><h4>WWW</h4><dd>world wide web</dd></dt>
+	
+		
+		</dl>
+		
+		<h2>ادخل بياناتك الشخصيه</h2>
+
+<form action="/action_page.php">
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value="John"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname" value="Doe"><br><br>
+  <input type="submit" value="Submit">
+</form> 
+
+<p>If you click the "Submit" button, the form-data will be sent to a page called "/action_page.php".</p>
+
+<form>  
+    <label for="gender">Gender: </label>  
+              <input type="radio" id="gender" name="gender" value="male"/>Male  
+              <input type="radio" id="gender" name="gender" value="female"/>Female <br/>  
+</form>
+
+		
+		
+		
+		
+		<script>  
+function validateform(){  
+var name=document.myform.name.value;  
+var password=document.myform.password.value;  
+  
+if (name==null || name==""){  
+  alert("Name can't be blank");  
+  return false;  
+}else if(password.length<6){  
+  alert("Password must be at least 6 characters long.");  
+  return false;  
+  }  
+}  
+</script>  
+
+<form name="myform" method="post" action="http://www.javatpoint.com/javascriptpages/valid.jsp" onsubmit="return validateform()" >  
+Name: <input type="text" name="name"><br/>  
+Password: <input type="password" name="password"><br/>  
+<input type="submit" value="register">
+		
+		
+		<script>  
+function validateemail()  
+{  
+var x=document.myform.email.value;  
+var atposition=x.indexOf("@");  
+var dotposition=x.lastIndexOf(".");  
+if (atposition<1 || dotposition<atposition+2 || dotposition+2>=x.length){  
+  alert("Please enter a valid e-mail address \n atpostion:"+atposition+"\n dotposition:"+dotposition);  
+  return false;  
+  }  
+}  
+</script>  
+
+<form name="myform"  method="post" action="http://www.javatpoint.com/javascriptpages/valid.jsp" onsubmit="return validateemail();">  
+Email: <input type="text" name="email"><br/>  
+  
+
+		<style>  
+p {  
+    background-color: pink;  
+}  
+p.padding {  
+    padding-top: 50px;  
+    padding-right: 100px;  
+    padding-bottom: 150px;  
+    padding-left: 200px;  
+}  
+</style>
+
+<p>This is a paragraph with no specified padding.</p>  
+<p class="padding">This is a paragraph with specified paddings.</p>
+
+
+
+<h1> ماهو مستواك التعليمي ؟  </h1>
+
+<form action="/action_page.php">
+  <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+  <label for="vehicle1"> ابتدائي</label><br>
+  <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+  <label for="vehicle2">ثانوي </label><br>
+  <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+  <label for="vehicle3"> جامعي</label><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+
+
+<a href="1.html"> <h1>Go next page</h1> </a>
+		
+        
+<script language="javascript">
+ var mobile=window.prompt("ادحل رقم الموبايل ");
+ var company=parseInt(mobile/10000000);
+ switch(company)
+ {
+ case 50:
+ case 55:window.alert("STC");break;
+ case 56:
+ case 54:window.alert("Mobily");break;
+ case 59:window.alert("zain");break;
+ default:window.alert("Wrong number");break;
+ }
+</script>
+
+    
+</body>
+
+
+</html>
